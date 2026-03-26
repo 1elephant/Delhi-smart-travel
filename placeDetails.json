@@ -1,0 +1,16 @@
+{
+  "Qutub Minar": {
+    "fee": "₹40 (Indians)",
+    "timing": "7 AM – 5 PM",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/3b/Qutub_Minar.jpg"
+    ]
+  },
+  "Hauz Khas Fort": {
+    "fee": "Free",
+    "timing": "10 AM – 6 PM",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hauz_Khas_Fort.jpg"
+    ]
+  }
+}

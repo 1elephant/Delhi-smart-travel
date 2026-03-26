@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DORA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+
+<body>
+  <nav>
+        <div class="container nav_container">
+            <a href="index.html" class="nav_logo">DILLI-GO-AI</a>
+            <ul class="nav_items">
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav_profile">
+                    <div class="avatar">
+                        <div id="open_nav-btn"><i class="uil uil-bars"></i></div>
+                    </div>
+                    <ul>
+                        <li class="btn sm"><a href="map.html"><i class="uil uil-map-marker-question"></i></a></li>
+                        <li class="btn sm"><a href="food.html"><i class="uil uil-utensils"></i></a></li>
+                        <li class="btn sm"><a href="index.html"><i class="uil uil-bell"></i></a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+  <h2 style="text-align:center; font-family:monospace;font-size:1.9rem;">BUDGET FOOD ASSISTENT</h2><hr>
+  <section class="food">
+    <input id="foodLocation" placeholder="Enter area (e.g. Connaught Place)">
+    <input id="foodBudget" type="number" placeholder="Total Budget (₹)">
+    <input id="foodPeople" type="number" placeholder="Number of People">
+
+    <select id="mealType">
+      <option>Breakfast</option>
+      <option>Lunch</option>
+      <option>Dinner</option>
+    </select>
+
+    <div class="btn ai" onclick="findFood()">Find Food</div>
+
+    <a href="map.html"><div class="btn ai" ><i class="uil uil-map-marker-question"></i></div></a>
+  </section><br><br>
+  <div id="foodMap"></div>
+  <div id="foodResults"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Food AI JS -->
+  <script src="food.js"></script>
+
+</body>
+</html>
+

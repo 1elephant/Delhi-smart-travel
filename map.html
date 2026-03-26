@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DORA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="container nav_container">
+            <a href="index.html" class="nav_logo">DILLI-GO-AI</a>
+            <ul class="nav_items">
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav_profile">
+                    <div class="avatar">
+                        <div id="open_nav-btn"><i class="uil uil-bars"></i></div>
+                    </div>
+                    <ul>
+                        <li class="btn sm"><a href="map.html"><i class="uil uil-map-marker-question"></i></a></li>
+                        <li class="btn sm"><a href="food.html"><i class="uil uil-utensils"></i></a></li>
+                        <li class="btn sm"><a href="index.html"><i class="uil uil-bell"></i></a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <h2 style="text-align: center;font-family: monospace;font-size:1.9rem;">ROAD MAP</h2>
+  <section class="map">
+    <input id="startInput"  placeholder="Starting place">
+    <input id="timeInput"  type="number" value="4">
+    <button class="btn ai" onclick="generateRoadmap()">Roadmap</button>
+    <a href="food.html"><div class="btn ai" id="budget"><i class="uil uil-utensils"></i></div></a>
+  </section><br><br><br><br>
+
+  <div id="map"></div>
+  <div id="itinerary"></div>
+
+  <div id="placeModal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()">×</span>
+    <h2 id="placeName"></h2>
+    <p id="placeFee"></p> 
+    <p id="placeTime"></p>
+    <img id="placeImage" />
+  </div>
+  </div>
+
+
+  <!-- JS MUST be at bottom -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+  <script src="map.js"></script>
+
+</body>
+</html>
